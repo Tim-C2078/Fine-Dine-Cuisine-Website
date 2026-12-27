@@ -1,0 +1,14 @@
+.hero {
+  position: relative; /* lets the wave sit inside the hero */
+  color: #fff;
+  padding: 120px 20px 160px;
+
+  .wave {
+    position: absolute;
+    bottom: -1px; /* removes any thin gap */
+    left: 0;
+    width: 100%;
+    height: 100px;
+    display: block;
+  }
+}
