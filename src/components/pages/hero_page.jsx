@@ -15,7 +15,7 @@ import Logo from "@/components/ui/logo";
 
 function CarouselPlugin() {
   const plugin = React.useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: false }),
+    Autoplay({ delay: 4000, stopOnInteraction: false }),
   );
 
   const images = [
@@ -84,8 +84,8 @@ function HeroPage() {
           <a href="#">Contact</a>
           <a href="#">Location</a>
         </div>
-        <button className="bg-[#FEE2AC] text-black px-6 py-3 rounded-full">
-          Book a Table
+        <button className="bg-[#FEE2AC] text-black px-6 py-3 rounded-full cursor-pointer hover:bg-[#F39A1E] transition-colors duration-300 hover:text-[#2B1A1A]">
+          Order Now
         </button>
       </nav>
 
@@ -94,12 +94,12 @@ function HeroPage() {
           Welcome to Fine Dine Cuisine
         </p>
 
-        <h1 className="text-5xl md:text-7xl font-bold mb-3">
+        <h1 className="text-5xl md:text-7xl font-bold mb-6">
           Experience the Art <br />
           of Fine Dining
         </h1>
 
-        <button className="cursor-pointer bg-transparent font-bold text-white px-8 py-4 rounded-full border-2 border-[#FEE2AC] hover:bg-[#FEE2AC] hover:text-black transition-colors duration-300">
+        <button className="cursor-pointer bg-transparent font-bold text-white px-8 py-4 rounded-full border-1 border-[#FEE2AC] hover:bg-[#F39A1E] transition-colors duration-300 hover:text-[#2B1A1A] hover:border-white border-1">
           Explore Our Menu
         </button>
       </div>

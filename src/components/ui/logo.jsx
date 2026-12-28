@@ -7,5 +7,6 @@ export default function Logo() {
     alt: "logo",
     width: 120,
     height: 120,
+    className: "cursor-pointer",
   });
 }

@@ -14,8 +14,8 @@ export default function Home() {
       <div className="w-full m-0 p-0">
         <HeroPage />
         <ServicesPage />
-        {/* <AboutUsPage />
-        <MenuPage />
+        <AboutUsPage />
+        {/* <MenuPage />
         <LocationPage />
         <TestimonialsPage />
         <OperatingHoursPage />
