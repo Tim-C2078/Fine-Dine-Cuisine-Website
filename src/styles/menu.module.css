@@ -1,0 +1,42 @@
+.menu {
+  position: relative;
+  width: 100%;
+  min-height: 50vh;
+  /* Text styling */
+  color: #fff;
+  padding: 120px 20px 160px;
+}
+
+.menu_card {
+  margin-top: 100px;
+  width: 100%;
+  color: #fff;
+  padding: 50px 20px;
+  background-color: #fff7ea;
+  background-image: url("/arches.png");
+  background-repeat: repeat;
+}
+
+.menu_top {
+  width: 100%;
+  min-height: 50vh;
+  font-size: 3rem; /* text-5xl */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  padding: 1.25rem; /* p-5 */
+
+  background-color: #6e1217;
+  background-image: url("/black-thread-light.png");
+  background-repeat: repeat;
+}
+
+/* Medium screens (768px and above) */
+@media (min-width: 768px) {
+  .menu_top {
+    font-size: 1.5rem; /* md:text-2xl */
+  }
+}

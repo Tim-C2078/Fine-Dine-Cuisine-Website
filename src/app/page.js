@@ -15,8 +15,8 @@ export default function Home() {
         <HeroPage />
         <ServicesPage />
         <AboutUsPage />
-        {/* <MenuPage />
-        <LocationPage />
+        <MenuPage />
+        {/* <LocationPage />
         <TestimonialsPage />
         <OperatingHoursPage />
         <FooterPage /> */}
