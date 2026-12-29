@@ -16,9 +16,8 @@ export default function Home() {
         <ServicesPage />
         <AboutUsPage />
         <MenuPage />
-        {/* <LocationPage />
-        <TestimonialsPage />
-        <OperatingHoursPage />
+        <LocationPage />
+        {/* <TestimonialsPage />
         <FooterPage /> */}
       </div>
     </>

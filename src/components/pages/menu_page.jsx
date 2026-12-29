@@ -31,29 +31,95 @@ function MenuPage() {
       </div>
       <div className="absolute grid z-[7] overflow-hidden gap-8 my-8 sm:grid-cols-1 lg:grid-cols-2 lg:gap-12 pb-10">
         <Card className={styles.menu_card}>
-          <CardContent className="flex w-full items-center justify-center text-center">
-            <p className="max-w-xs leading-8 text-[#9B1C22] ">
-              Welcome to Fine Dine Cuisine, where culinary excellence meets
-              exceptional service. Our restaurant is dedicated to providing an
-              unforgettable dining experience, combining exquisite flavors,
-              elegant ambiance, and attentive hospitality. From our carefully
-              crafted menu to our thoughtfully curated wine selection, every
-              detail is designed to delight your senses. Join us for a memorable
-              journey of taste and sophistication.
-            </p>
+          <CardContent className="grid gap-8">
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Acheke Small</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 150</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Acheke Large</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 220</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Check Check Small</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 60</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Banku X Okro stew</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 200</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Loaded fries Small</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 85</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Loaded fries Large</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 150</div>
+            </div>
           </CardContent>
         </Card>
         <Card className={styles.menu_card}>
-          <CardContent className="flex w-full items-center justify-center text-center">
-            <p className="max-w-xs leading-8 text-[#9B1C22] ">
-              Welcome to Fine Dine Cuisine, where culinary excellence meets
-              exceptional service. Our restaurant is dedicated to providing an
-              unforgettable dining experience, combining exquisite flavors,
-              elegant ambiance, and attentive hospitality. From our carefully
-              crafted menu to our thoughtfully curated wine selection, every
-              detail is designed to delight your senses. Join us for a memorable
-              journey of taste and sophistication.
-            </p>
+          <CardContent className="grid gap-8">
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Seafood Medium</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 350</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Seafood Large</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 500</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Kenkey X Tilapia</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 135</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Check Check Large</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 100</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Friedrice/ Jollof</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 65</div>
+            </div>
+            <div className="text-[#9B1C22] grid grid-cols-[auto_1fr_auto] items-center gap-3 w-full">
+              <div className="text-left">Assorted Friedrice/Jollof</div>
+
+              <div className="border-b-2 border-dotted border-[#9B1C22] mt-2"></div>
+
+              <div className="text-right whitespace-nowrap">Ghc 100</div>
+            </div>
           </CardContent>
         </Card>
       </div>
